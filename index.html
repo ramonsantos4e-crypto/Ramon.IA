@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramon Assistente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="capa" class="tela-inicio">
+        <div class="conteudo-capa">
+            <img src="logo.png" class="logo-ramon">
+            <h1 class="titulo-capa">RAMON</h1>
+            <p class="carregando">Iniciando sistema...</p>
+        </div>
+    </div>
+
+    <div id="conteudo-principal" class="container" style="display:none;">
+        <header>
+            <img src="logo.png" style="width: 60px; filter: drop-shadow(0 0 5px red);">
+            <h1 style="color: #ff0000; margin: 10px 0;">SISTEMA RAMON</h1>
+            <p id="status-ramon">"Teimoso, sincero e online. Manda as ordens!"</p>
+        </header>
+
+        <hr style="border: 0.5px solid #333; margin: 20px 0;">
+
+        <section class="card">
+            <h2>⏰ Despertador</h2>
+            <input type="time" id="hora-alarme">
+            <button onclick="definirAlarme()">Definir Alarme</button>
+            <p id="aviso-alarme" style="font-size: 0.8rem; margin-top: 10px;"></p>
+        </section>
+
+        <section class="card">
+            <h2>📝 Tarefas do Dia</h2>
+            <div style="display: flex; gap: 5px;">
+                <input type="text" id="nova-tarefa" placeholder="O que tem pra hoje?">
+                <button onclick="adicionarTarefa()" style="width: 80px;">ADD</button>
+            </div>
+            <ul id="lista-tarefas"></ul>
+        </section>
+
+        <section class="card">
+            <h2>💡 Modo Conselhos</h2>
+            <input type="text" id="pergunta-conselho" placeholder="Dúvida? Pergunta aí...">
+            <button onclick="pedirConselho()">Manda a real, Ramon</button>
+            <p id="resposta-conselho" class="balao"></p>
+        </section>
+
+        <section class="card">
+            <h2>🎮 Jogo da Velha</h2>
+            <div id="tabuleiro" class="grid-jogo">
+                <div class="celula" onclick="fazerJogada(0)"></div>
+                <div class="celula" onclick="fazerJogada(1)"></div>
+                <div class="celula" onclick="fazerJogada(2)"></div>
+                <div class="celula" onclick="fazerJogada(3)"></div>
+                <div class="celula" onclick="fazerJogada(4)"></div>
+                <div class="celula" onclick="fazerJogada(5)"></div>
+                <div class="celula" onclick="fazerJogada(6)"></div>
+                <div class="celula" onclick="fazerJogada(7)"></div>
+                <div class="celula" onclick="fazerJogada(8)"></div>
+            </div>
+            <p id="status-jogo" style="margin-top: 10px; color: #ff0000; font-weight: bold;"></p>
+            <button onclick="resetarJogo()">Reiniciar Jogo</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

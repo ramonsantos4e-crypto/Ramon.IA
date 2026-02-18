@@ -1,0 +1,92 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    overflow-x: hidden;
+}
+
+/* Capa e Animações */
+.tela-inicio {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: #000;
+    display: flex; justify-content: center; align-items: center;
+    z-index: 9999; text-align: center;
+}
+
+.logo-ramon {
+    width: 280px;
+    filter: drop-shadow(0 0 20px #ff0000);
+    animation: pulsar 2s infinite ease-in-out;
+}
+
+@keyframes pulsar {
+    0%, 100% { transform: scale(1); opacity: 1; filter: drop-shadow(0 0 20px #ff0000); }
+    50% { transform: scale(0.92); opacity: 0.6; filter: drop-shadow(0 0 5px #8b0000); }
+}
+
+.titulo-capa { color: #ff0000; letter-spacing: 12px; margin-top: 20px; text-shadow: 2px 2px 10px rgba(255,0,0,0.5); }
+.carregando { color: #555; font-size: 0.9rem; margin-top: 10px; }
+
+/* Container Principal */
+.container { width: 90%; max-width: 450px; padding: 20px; text-align: center; }
+
+.card {
+    background: #141414;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #222;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+h2 { color: #8b0000; font-size: 1.1rem; text-transform: uppercase; border-bottom: 1px solid #333; padding-bottom: 10px; }
+
+input {
+    padding: 12px; background: #1a1a1a; border: 1px solid #333; color: #fff;
+    border-radius: 4px; width: calc(100% - 26px); margin-top: 10px;
+}
+
+button {
+    background: #4a0000; color: white; border: none; padding: 12px;
+    cursor: pointer; border-radius: 4px; font-weight: bold; margin-top: 10px; width: 100%; transition: 0.3s;
+}
+
+button:hover { background: #ff0000; box-shadow: 0 0 10px #ff0000; }
+
+/* Lista e Conselhos */
+ul { list-style: none; padding: 0; margin-top: 15px; text-align: left; }
+li { background: #1d1d1d; padding: 10px; margin-bottom: 5px; border-left: 3px solid #ff0000; display: flex; justify-content: space-between; align-items: center; }
+
+.balao { margin-top: 15px; padding: 15px; border: 1px dashed #ff0000; background: #000; color: #ff4d4d; font-style: italic; min-height: 20px; }
+
+.grid-jogo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    max-width: 210px;
+    margin: 20px auto;
+}
+
+.celula {
+    width: 65px;
+    height: 65px;
+    background: #000;
+    border: 1px solid #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    color: #fff;
+    transition: 0.2s;
+}
+
+.celula:hover {
+    background: #1a0000;
+    border-color: #ff0000;
+}
